@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunyuming | 个人主页</title>
+    <!-- Bootstrap 资源 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <style>
+        /* 顶部导航样式 */
+        .top-header {
+            background-color: #409eff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+        }
+        .user-avatar {
+            width: 48px;
+            height: 48px;
+            object-fit: cover;
+            border: 2px solid #ffffff;
+        }
+        .user-name {
+            color: #fff;
+            font-weight: 500;
+            margin: 0;
+        }
+        .nav-link {
+            color: #fff !important;
+        }
+        .nav-link:hover {
+            color: #e6f4ff !important;
+        }
+        /* 板块背景区分 */
+        .section-1 { background-color: #f8f9fa; }
+        .section-2 { background-color: #f0f7ff; }
+        /* 卡片动效 */
+        .content-card { transition: transform 0.2s ease; }
+        .content-card:hover { transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+<!-- 顶部：头像 + 姓名 + 导航 横向排列 -->
+<header class="top-header py-2">
+    <div class="container">
+        <div class="d-flex align-items-center justify-content-between">
+            <!-- 左侧 头像+姓名 -->
+            <div class="d-flex align-items-center gap-3">
+                <img src="1.jpg" class="user-avatar rounded-circle" alt="个人头像">
+                <h5 class="user-name">Sunyuming</h5>
+            </div>
+            <!-- 桌面端导航 -->
+            <nav class="d-none d-md-block">
+                <ul class="nav gap-4">
+                    <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+                    <li class="nav-item"><a class="nav-link" href="life.html">生活随笔</a></li>
+                    <li class="nav-item"><a class="nav-link" href="study.html">学习分享</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">联系我</a></li>
+                </ul>
+            </nav>
+            <!-- 移动端汉堡按钮 -->
+            <button class="navbar-toggler d-md-none text-white border-0 bg-transparent" 
+                    data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+                <i class="bi bi-list fs-3"></i>
+            </button>
+        </div>
+        <!-- 移动端下拉菜单 -->
+        <div class="collapse d-md-none mt-2" id="mobileMenu">
+            <ul class="nav flex-column gap-2">
+                <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+                <li class="nav-item"><a class="nav-link" href="life.html">生活随笔</a></li>
+                <li class="nav-item"><a class="nav-link" href="study.html">学习分享</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">联系我</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<!-- 板块1：首页引导 -->
+<section class="py-5 text-center">
+    <div class="container">
+        <h2 class="mb-3">欢迎来到我的个人空间</h2>
+        <p class="text-secondary fs-5 mb-4">记录日常点滴，分享生活与学习心得</p>
+        <a href="life.html" class="btn btn-primary me-2">进入生活板块</a>
+        <a href="study.html" class="btn btn-outline-primary">进入学习板块</a>
+    </div>
+</section>
+
+<!-- 板块2：生活随笔（主页展示内容，子链接跳转独立页） -->
+<section class="section-1 py-5">
+    <div class="container">
+        <h3 class="text-center mb-5 pb-2 border-bottom">生活随笔</h3>
+        <div class="row align-items-center">
+            <div class="col-lg-5 mb-4 mb-lg-0">
+                <img src="2.jpg" class="img-fluid rounded shadow-sm" alt="生活日常">
+            </div>
+            <div class="col-lg-7">
+                <h4>日常点滴记录</h4>
+                <p class="text-muted">在这里分享生活中的趣事、心情感悟与日常见闻，简单记录每一天的美好瞬间。</p>
+                <!-- 子链接 → 跳转独立网页 -->
+                <a href="article.html" class="btn btn-primary mt-2 me-2">最新文章</a>
+                <a href="diary.html" class="btn btn-outline-secondary mt-2">往期日记</a>
+                <a href="life.html" class="btn btn-outline-info mt-2">进入生活专区</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 板块3：学习分享（主页展示内容，子链接跳转独立页） -->
+<section class="section-2 py-5">
+    <div class="container">
+        <h3 class="text-center mb-5 pb-2 border-bottom">学习分享</h3>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card content-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">知识笔记</h5>
+                        <p class="card-text">整理日常学习知识点、总结与干货内容，方便查阅复习。</p>
+                        <a href="note.html" class="btn btn-sm btn-primary">查看笔记</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card content-card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">经验心得</h5>
+                        <p class="card-text">分享学习方法、技巧与避坑经验，和大家共同进步。</p>
+                        <a href="study.html" class="btn btn-sm btn-outline-secondary">查看更多</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 板块4：联系我（主页展示内容，链接跳转独立页） -->
+<section class="py-5 text-center">
+    <div class="container">
+        <h3 class="mb-3">交流与联系</h3>
+        <p class="text-muted mb-4">如果你有想法、建议，欢迎随时和我沟通交流</p>
+        <a href="contact.html" class="btn btn-success me-2">在线留言</a>
+        <a href="contact.html" class="btn btn-outline-success">社交账号</a>
+    </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="bg-secondary text-white py-3 text-center">
+    <p class="mb-0">© 2026 Sunyuming 个人博客 | 仅供学习交流</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
